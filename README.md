@@ -52,15 +52,35 @@ Premiums are dynamically adjusted:
 
 ---
 
-## Donation-Based Coverage Model
+## Trust-Based Eligibility & Subsidized Coverage System
 
-The platform includes a shared donation pool.
+- The platform follows a weekly premium model for all workers
 
-If sufficient funds are available:
-- Workers receive full coverage  
-- No premium is charged for that week  
+- A Trust Score is assigned based on:
+  - Activity consistency
+  - Past claims
+  - Location reliability
 
-This improves accessibility and enables social impact.
+- Claim eligibility depends on minimum activity history to prevent short-term misuse
+
+- The donation pool subsidizes premiums for:
+  - Low-income workers
+  - High-risk zones
+
+- Trust Score impacts system behavior:
+  - High Trust Score → lower premiums and faster payouts
+  - Low Trust Score → stricter validation and delayed eligibility
+
+- AI detects abnormal behavior such as:
+  - Join-and-claim patterns
+  - Unusual claim frequency
+  - Location inconsistencies
+
+- Ensures:
+  - Fair pricing for all users
+  - No randomness or timing-based advantage
+  - Prevention of misuse
+  - Support for genuine workers
 
 ---
 
