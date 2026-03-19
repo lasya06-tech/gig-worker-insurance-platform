@@ -52,7 +52,7 @@ Premiums are dynamically adjusted:
 
 ---
 
-## Trust-Based Eligibility & Subsidized Coverage System
+## Trust-Based Eligibility & Subsidized Coverage System(Our Value-Added Features)
 
 - The platform follows a weekly premium model for all workers
 
